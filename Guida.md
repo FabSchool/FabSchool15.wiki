@@ -138,7 +138,7 @@ Sarà la classe in plenaria ad autovalutare i progetti e a scegliere il progetto
 
 Ogni classe sceglierà i criteri che dovranno essere aderenti agli indicatori di fattibilità e coerenti con l’ideazione.
 
-A titolo puramente esemplificativo vi mettiamo a disposizione una [_rubric_](http:/#) su cui è possibile fare un autovalutazione dei progetti in base ad alcuni elementi.
+A titolo puramente esemplificativo vi mettiamo a disposizione una [_rubric_](http://wemake.cc/core/uploads/2015/10/Rubric-ideazione.pdf) su cui è possibile fare un autovalutazione dei progetti in base ad alcuni elementi.
 
 Verrà individuato **solo un progetto** e sarà scelto dalla classe.
 
@@ -216,4 +216,3 @@ Orari Chat skype:
 - 4 novembre - dalle 14,30 alle 16,30
 - 5 novembre - dalle 14,30 alle 16,30
 - 6 novembre - dalle 10 alle 12
-
