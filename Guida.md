@@ -195,11 +195,18 @@ Sono sostanzialmente due i motivi:
 * rilevare errori procedurali o concettuali non chiaramente emersi durante le fasi di sviluppo e rilevarli nella documentazione
 * condividere per consentire la replicabilità del progetto o una sua modifica
 
+Un esempio di documentazione: [http://www.instructables.com/id/Circular-Knitic/](http://www.instructables.com/id/Circular-Knitic/)
+
+-----
+
 La comunicazione progettuale attiene invece ad un’altra sfera di competenze relativa appunto al saper comunicare e argomentare.
 
 Comunicare un progetto è importante non solo per far sapere agli altri dell’esistenza del progetto-oggetto sviluppato, ma consente di presentarci attraverso le nostre competenze pregresse e quelle acquisite durante il progetto. Non c’è uno strumento ideale per la presentazione-comunicazione progettuale. Come abbiamo già avuto modo di dire possono essere fatti dei video, delle presentazioni, un blog o quello che si vuole.
 
 Documentazione progettuale e comunicazione dovranno essere inviati a Fabschool entro il 20 dicembre 2015 attraverso un form che troverete sul github.
+
+Un esempio su come si può comunicare un progetto: [http://www.thespacetrip.it/](http://www.thespacetrip.it/)
+
 
 ##Contatti
 
