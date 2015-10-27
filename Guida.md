@@ -22,7 +22,7 @@
 
 [Documentazione e comunicazione](Guida#documentazione-e-comunicazione)
 
-Contatti
+[Contatti](Guida#contatti)
 
 ##Introduzione
 
