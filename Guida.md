@@ -2,7 +2,7 @@
 
 [Introduzione](Guida#introduzione)
 
-[Come Procedere](Guida#come-procedere)
+[Come procedere](Guida#come-procedere)
 
 [Come affrontare il tema](Guida#come-affrontare-il-tema)
 
