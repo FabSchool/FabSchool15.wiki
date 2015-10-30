@@ -176,7 +176,7 @@ Le tecnologie che presenta FabSchool sono disponibili in rete con software [_Ope
 
 Abbiamo predisposto per venirvi incontro una specie di guida alle tecnologie che vi è utile anche per prendere dimestichezza con gli strumenti e le macchine che utilizzeremo.
 
-[Risorse Tecnologie](/wiki/RisorseTecnologie)
+[Risorse Tecnologie](https://github.com/fabschool/fabschool15/wiki/RisorseTecnologie)
 
 ##Invio del progetto
 
