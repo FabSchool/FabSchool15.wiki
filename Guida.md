@@ -207,6 +207,8 @@ Documentazione progettuale e comunicazione dovranno essere inviati a Fabschool e
 
 Un esempio su come si può comunicare un progetto: [http://www.thespacetrip.it/](http://www.thespacetrip.it/)
 
+L'invio della documentazione e comunicazione di progetto deve essere effettuato entro il 20 dicembre attraverso [questo form] (https://docs.google.com/forms/d/1dSRRHok0LhaBhfhvBb3KFKhLuKbYV8ZYoI8RRxSUj0c/viewform)
+
 
 ##Contatti
 
@@ -223,3 +225,5 @@ Orari Chat skype:
 - 4 novembre - dalle 14,30 alle 16,30
 - 5 novembre - dalle 14,30 alle 16,30
 - 6 novembre - dalle 10 alle 12
+
+dal 18 al 24 novembre per il Liceo Cremona
