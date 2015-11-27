@@ -186,8 +186,12 @@ E’ possibile compilare [il form](https://docs.google.com/forms/d/1f6c8cuhuoftX
 
 ##Documentazione e comunicazione
 
-C’è una grande differenza tra documentazione progettuale e comunicazione del progetto.
+C’è una grande differenza tra **documentazione** progettuale e **comunicazione** del progetto.
 
+L'invio della documentazione e comunicazione di progetto deve essere effettuato entro il 20 dicembre attraverso [questo form] (https://docs.google.com/forms/d/1dSRRHok0LhaBhfhvBb3KFKhLuKbYV8ZYoI8RRxSUj0c/viewform)
+
+
+###Documentazione
 La documentazione di progetto attiene a tutti gli elementi sviluppati durante la progettazione: dall’ideazione alla sua comunicazione. E’ come tenere un diario di bordo corredato da immagini, video e disegni. Perchè tener traccia di ciò che si è fatto in itinere?
 
 Sono sostanzialmente due i motivi:
@@ -197,7 +201,7 @@ Sono sostanzialmente due i motivi:
 
 Un esempio di documentazione: [http://www.instructables.com/id/Circular-Knitic/](http://www.instructables.com/id/Circular-Knitic/)
 
------
+###Comunicazione
 
 La comunicazione progettuale attiene invece ad un’altra sfera di competenze relativa appunto al saper comunicare e argomentare.
 
@@ -206,8 +210,6 @@ Comunicare un progetto è importante non solo per far sapere agli altri dell’e
 Documentazione progettuale e comunicazione dovranno essere inviati a Fabschool entro il 20 dicembre 2015 attraverso un form che troverete sul github.
 
 Un esempio su come si può comunicare un progetto: [http://www.thespacetrip.it/](http://www.thespacetrip.it/)
-
-L'invio della documentazione e comunicazione di progetto deve essere effettuato entro il 20 dicembre attraverso [questo form] (https://docs.google.com/forms/d/1dSRRHok0LhaBhfhvBb3KFKhLuKbYV8ZYoI8RRxSUj0c/viewform)
 
 
 ##Contatti
