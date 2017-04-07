@@ -2,7 +2,7 @@
 
 [Wiki Home](Home)
 
-[Guida per i partecipanti] (guida)
+[Guida per i partecipanti](guida)
 
 [Risorse fase Ideazione](RisorseIdeazione)
 
