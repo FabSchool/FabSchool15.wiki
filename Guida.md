@@ -1,6 +1,6 @@
 # Guida - Fabschool 2015
 
-[Introduzione](Guida#introduzione)
+[Introduzione](Guida##introduzione)
 
 [Come procedere](Guida#come-procedere)
 
